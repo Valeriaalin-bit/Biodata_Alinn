@@ -1,0 +1,70 @@
+body {
+    margin: 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: linear-gradient(135deg, #007FFF, #66B2FF);
+    min-height: 100vh;
+}
+
+.card {
+    width: 480px;
+    margin: 40px auto;
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 18px;
+    box-shadow: 0 15px 35px rgba(0, 127, 255, 0.25);
+}
+
+h1, h2, h3 {
+    text-align: center;
+    color: #005FCC;
+}
+
+p {
+    color: #333;
+    line-height: 1.6;
+}
+
+.foto {
+    width: 130px;
+    height: 130px;
+    border-radius: 15%;
+    display: block;
+    margin: 10px auto;
+    border: 2px solid #007FFF;
+}
+
+ol, ul {
+    margin-left: 25px;
+}
+
+.kotak li {
+    list-style: square;
+    color: #007FFF;
+}
+
+.btn {
+    display: block;
+    margin: 25px auto 0;
+    text-align: center;
+    background: linear-gradient(135deg, #007FFF, #005FCC);
+    color: white;
+    padding: 12px;
+    width: 70%;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: bold;
+}
+
+.motto {
+    margin-top: 20px;
+    text-align: center;
+    font-weight: bold;
+    color: #007FFF;
+}
+
+
+.keinginan {
+    background: #f0f8f0;
+    padding: 15px;
+    border-radius: 10px;
+}
